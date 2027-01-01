@@ -212,4 +212,8 @@ nav{font-size:1.03rem}
 .step .body .credit{margin:-.5rem 0 1rem;font-size:.72rem;line-height:1.4;color:#5a6058}
 .step .body .credit a{color:inherit}
 
-.step .body img.face{object-position:50% 30%}
+
+.step .body .side{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:1.3rem;align-items:center}
+.step .body .side img.face{aspect-ratio:2/3;object-fit:cover;margin:.8rem 0 0}
+.step .body .side p{margin:0}
+@media(max-width:560px){.step .body .side{grid-template-columns:1fr;gap:.6rem}.step .body .side img.face{max-width:280px;margin:.8rem auto 0}}
