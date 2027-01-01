@@ -1,10 +1,13 @@
 /*FONTFACE*/
-@font-face{font-family:"Branch";src:local("Branch"),url("fonts/branch.woff2") format("woff2"),url("fonts/branch.woff") format("woff"),url("fonts/branch.otf") format("opentype");font-display:swap}
-@font-face{font-family:"Cherston";src:local("Cherston"),url("fonts/cherston.woff2") format("woff2"),url("fonts/cherston.woff") format("woff"),url("fonts/cherston.otf") format("opentype");font-display:swap}
-@font-face{font-family:"IvyPresto Display";src:local("IvyPresto Display"),url("fonts/ivypresto-display.woff2") format("woff2"),url("fonts/ivypresto-display.woff") format("woff"),url("fonts/ivypresto-display.otf") format("opentype");font-display:swap}
+@font-face{font-family:"Inter";font-weight:400;src:url("fonts/inter-400.woff") format("woff");font-display:swap}
+@font-face{font-family:"Inter";font-weight:500;src:url("fonts/inter-500.woff") format("woff");font-display:swap}
+@font-face{font-family:"Inter";font-weight:600 700;src:url("fonts/inter-600.woff") format("woff");font-display:swap}
+@font-face{font-family:"Lora";font-weight:400 700;src:url("fonts/lora.woff") format("woff");font-display:swap}
+@font-face{font-family:"Crimson Text";font-weight:400;src:url("fonts/crimson-400.woff") format("woff");font-display:swap}
+@font-face{font-family:"Cardo";font-weight:400;src:url("fonts/cardo-400.woff") format("woff");font-display:swap}
 /*ENDFONTFACE*/
 :root{--bg:#1b1f1b;--bg2:#242924;--bg3:#2d332d;--deep:#141714;--text:#f1ece0;--muted:#cfc8b3;--cream:#ddc69e;--orange:#e39a62;--blue:#9ec7e3;--line:rgba(241,233,216,.2);
---serif:"IvyPresto Display","Fraunces",Georgia,"Times New Roman",serif;--display:"Branch","Playfair Display",Georgia,serif;--caps:"Cherston","Marcellus",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark;--scrubs:url("images/scrubs.jpg")}
+--serif:"Lora",Georgia,"Times New Roman",serif;--display:"Crimson Text",Georgia,serif;--caps:"Cardo",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark;--scrubs:url("images/scrubs.jpg")}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -176,3 +179,15 @@ nav{font-size:1.03rem}
 .contact .blist a:hover,.contact .clist a:hover{text-decoration:underline;text-underline-offset:4px}
 .contact .fine{border-top:0;margin-top:4rem;padding-top:0}
 @media(max-width:820px){.contact .foot{grid-template-columns:1fr;gap:2.2rem;margin-top:3rem}}
+
+/* journey photo pairs, legal page */
+.step .body .gal{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.8rem 0 1rem}
+.step .body .gal img{margin:0;aspect-ratio:4/3}
+.step .body .nophoto{margin-top:.6rem}
+@media(max-width:560px){.step .body .gal{grid-template-columns:1fr}}
+.legal{max-width:46rem;padding:3rem 0 4rem}
+.legal h1{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:1rem}
+.legal h2{font-size:1.35rem;margin:2rem 0 .5rem}
+.legal p,.legal li{color:var(--muted)}
+.legal a{color:var(--text)}
+.meta b{letter-spacing:.06em;font-size:.58rem;overflow-wrap:normal;word-break:normal;hyphens:none}
